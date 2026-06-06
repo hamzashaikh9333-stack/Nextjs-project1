@@ -3,14 +3,12 @@ import React from "react";
 
 const layout = ({ children }) => {
   return (
-    <html lang="en" className={`h-full antialiased`}>
-      <body className="min-h-full flex flex-col">
-        <div>
-          <MainNav />
-        </div>
-        <div className="flex-1">{children}</div>
-      </body>
-    </html>
+    <>
+      <div>
+        <MainNav />
+      </div>
+      <div className="flex-1">{children}</div>
+    </>
   );
 };
 

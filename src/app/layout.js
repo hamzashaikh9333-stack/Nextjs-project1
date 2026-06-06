@@ -8,7 +8,11 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html suppressHydrationWarning lang="en" className={`h-full antialiased`}>
+    <html
+      lang="en"
+      suppressHydrationWarning={true}
+      className={`h-full antialiased`}
+    >
       <body className="min-h-full flex flex-col">
         <ThemeProvider
           attribute="class"
